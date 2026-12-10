@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "astro": "^7.4.11",
+    "dependencies": "^0.0.1",
     "maplibre-gl": "^6.18.0"
   },
   "allowScripts": {
